@@ -1,4 +1,4 @@
-// 12.3 基本实现完全ls的功能（第四个完整版）
+// 12.1 基本实现完全ls的功能（第三个完整版）
 #define _XOPEN_SOURCE 700 // 调整默认环境，使某些函数（如lstat）可以正常调用
 #include <stdio.h>
 #include <dirent.h> // DIR类型
